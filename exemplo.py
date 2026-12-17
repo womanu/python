@@ -185,7 +185,8 @@ while True:
 
                         produto.estoque -= quantidade
 
-                        total = aplicar_desconto(subtotal)
+                        total = subtotal
+                        aplicar_desconto(total)
 
                         print(f"Total: R$ {total:.2f}")
 
